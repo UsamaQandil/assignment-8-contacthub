@@ -1,0 +1,119 @@
+:root {
+    --purple-main: #6c3ce9;
+    --purple-hover: #5828d4;
+}
+
+body {
+    background-color: #f8f9fc;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Custom Purple Theme */
+.text-purple {
+    color: var(--purple-main) ;
+}
+
+.btn-purple {
+    background: linear-gradient(135deg, #7c3aed, #5b21b6);
+    border: none;
+    transition: all 0.2s ease;
+}
+
+.btn-purple:hover {
+    background: linear-gradient(135deg, #6d28d9, #4c1d95);
+    transform: translateY(-1px);
+}
+
+/* Fixed Square Icons */
+.brand-icon {
+    width: 42px;
+    height: 42px;
+    background: linear-gradient(135deg, #7c3aed, #5b21b6);
+}
+
+.stat-icon {
+    width: 48px;
+    height: 48px;
+}
+
+.sidebar-icon {
+    width: 36px;
+    height: 36px;
+}
+
+.empty-icon {
+    width: 72px;
+    height: 72px;
+}
+
+/* Card Hover Effect for Contacts */
+.contact-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .08);
+}
+
+.modal-body-scroll {
+    max-height: 80vh;
+    overflow-y: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.modal-body-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+.group-sytyle {
+    cursor: pointer;
+}
+
+.fav-sidebar-item {
+    background-color: #f8f9fa;
+    transition: background-color 0.2s ease;
+    cursor: pointer;
+}
+
+.fav-sidebar-item:hover {
+    background-color: #fcf8e8;
+}
+
+.fav-call-btn {
+    background-color: #dff7eb;
+    color: #198754;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.fav-sidebar-item:hover .fav-call-btn,
+.fav-call-btn:hover {
+    background-color: #45c486;
+    color: #ffffff;
+    
+}
+
+
+.emerg-sidebar-item {
+    background-color: #f8f9fa;
+    transition: background-color 0.2s ease;
+    cursor: pointer;
+}
+
+.emerg-sidebar-item:hover {
+    background-color: #fdf0f2;
+}
+
+.emerg-call-btn {
+    background-color: #ffe5ea;
+    color: #dc3545;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.emerg-sidebar-item:hover .emerg-call-btn,
+.emerg-call-btn:hover {
+    background-color: #ff4d6d;
+    color: #ffffff;
+}
+
